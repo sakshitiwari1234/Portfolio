@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Editorial Typography System
+   ========================================================================== */
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-hand {
+  font-family: var(--font-hand);
+}
+
+/* Section Metadata Label */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.section-label-num {
+  color: var(--color-terracotta);
+}
+
+.section-label-rule {
+  width: 24px;
+  height: 1px;
+  background-color: var(--color-border-strong);
+}
+
+/* Editorial Display & Headings */
+.heading-display {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 6.2vw, 5.4rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.028em;
+  color: var(--color-text);
+}
+
+.heading-section {
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 4vw, 3.45rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.022em;
+  color: var(--color-text);
+}
+
+.heading-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(0.98rem, 1.3vw, 1.1rem);
+  font-weight: 400;
+  line-height: 1.62;
+  color: var(--color-text-muted);
+}
+
+.eyebrow-meta {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.body-copy {
+  font-family: var(--font-sans);
+  font-size: 0.9875rem;
+  line-height: 1.75;
+  color: var(--color-text-soft);
+}
+
+.editorial-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+  line-height: 1.38;
+  color: var(--color-text-soft);
+}
+
+.handwritten-note {
+  font-family: var(--font-hand);
+  font-size: 1.32rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-terracotta);
+  letter-spacing: 0.01em;
+}

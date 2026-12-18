@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Design Variables — Warm Editorial + Creative Engineering (Refined Palette)
+   ========================================================================== */
+
+:root {
+  /* Core Ivory & Charcoal Surfaces */
+  --color-bg: #f5f1e8;
+  --color-cream: #fbf9f3;
+  --color-bg-subtle: #ebe5d8;
+  --color-bg-plate: #e3dcd0;
+  --color-nav-backdrop: rgba(245, 241, 232, 0.92);
+
+  /* Subtle Dark Editorial Canvas (ITU-WTSA Feature Spread) */
+  --color-dark-bg: #252724;
+  --color-dark-surface: #2e312c;
+  --color-dark-border: #3d403a;
+  --color-dark-text: #f5f1e8;
+  --color-dark-muted: #b3aea3;
+
+  /* Ink & Text */
+  --color-text: #1c1c1a;
+  --color-text-soft: #3a3934;
+  --color-text-muted: #68655d;
+  --color-text-faint: #989388;
+
+  /* Primary Accent — Sage & Deep Sage */
+  --color-sage: #78846f;
+  --color-deep-sage: #4f5d4b;
+  --color-sage-soft: #e6ebe2;
+  --color-sage-border: #bec8b7;
+
+  /* Rare Secondary Accent — Terracotta & Soft Clay */
+  --color-terracotta: #a86f5b;
+  --color-soft-clay: #c9a394;
+  --color-terracotta-soft: #f2e7e2;
+
+  /* Hairlines & Borders */
+  --color-border: #d8d2c7;
+  --color-border-strong: #bfb8ab;
+
+  /* Typography Families */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-hand: 'Caveat', cursive;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --section-space: clamp(5.5rem, 10vw, 9.25rem);
+  --nav-height: 72px;
+
+  /* Radii — Sharp editorial edges */
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+
+  /* Paper Elevation — Used sparingly */
+  --shadow-subtle: 0 18px 42px -28px rgba(28, 28, 26, 0.22);
+  --shadow-modal: 0 32px 72px -26px rgba(28, 28, 26, 0.34);
+
+  /* Motion — Slow, calm editorial easing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 240ms;
+  --duration-base: 480ms;
+  --duration-slow: 780ms;
+}
